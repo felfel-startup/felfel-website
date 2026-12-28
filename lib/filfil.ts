@@ -6,7 +6,7 @@ export const config = {
   socials: { Instagram: 'https://www.instagram.com/felfel_tech', LinkedIn: 'https://www.linkedin.com/company/felfel-tech/' },
   team: [
     { en: 'Noor Al-Hindi', ar: 'نور الهندي', role: 'CEO', photo: '/team-noor.svg' },
-    { en: 'Mais Owais', ar: 'ميس عويس', role: 'CTO', photo: '/team-mais.svg' },
+    { en: 'Mays Owais', ar: 'ميس عويس', role: 'CTO', photo: '/team-mais.svg' },
     { en: 'Nadeem Ballout', ar: 'نديم بلوط', role: 'COO', photo: '/team-nadeem.svg' },
   ],
 };
